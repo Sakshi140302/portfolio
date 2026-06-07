@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabit - UI/UX Case Study</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+         /* Section 1 Styling */
+.section-problem-statement {
+    padding: 60px 20px; /* Top/bottom padding, side padding */
+    background-color: #f8f8f8; /* Light background for separation */
+    text-align: center; /* Center align all content within the section */
+}
+
+.section-problem-statement .container {
+    max-width: 960px; /* Max width of the content area */
+    margin: 0 auto; /* Center the container */
+}
+
+.problem-statement-subtitle {
+    font-size: 1.2em; /* Smaller font for subtitle */
+    color: #777; /* Softer color */
+    margin-bottom: 10px; /* Space below subtitle */
+    text-transform: uppercase; /* Make it uppercase */
+    letter-spacing: 1px;
+}
+
+.problem-statement-image-wrapper {
+    margin-bottom: 30px; /* Space below the image */
+}
+
+.problem-statement-main-image {
+    max-width: 100%; /* Ensures image is fully responsive */
+    height: auto; /* Maintains aspect ratio */
+    display: block; /* Removes extra space below image */
+    margin: 0 auto; /* Center the image */
+    border-radius: 8px; /* Slightly rounded corners for the image */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+.problem-statement-heading {
+    font-size: 2.5em; /* Large heading */
+    color: #333; /* Darker color for main heading */
+    line-height: 1.2;
+    margin-top: 0; /* Remove default top margin */
+    margin-bottom: 20px; /* Space below heading */
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .section-problem-statement {
+        padding: 40px 15px; /* Reduce padding on smaller screens */
+    }
+
+    .problem-statement-heading {
+        font-size: 2em; /* Smaller heading on smaller screens */
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .section-problem-statement {
+        padding: 30px 10px; /* Even less padding on very small screens */
+    }
+
+    .problem-statement-heading {
+        font-size: 1.7em; /* Even smaller heading for mobile */
+    }
+
+    .problem-statement-subtitle {
+        font-size: 1em;
+    }
+}
+        }
+    </style>
+</head>
+<body >
+
+    <section class="section-problem-statement">
+        <div class="container">
+            <h2 class="problem-statement-subtitle">Problem Statement</h2>
+            <div class="problem-statement-image-wrapper">
+                <img src="https://via.placeholder.com/800x400/CCCCCC/FFFFFF?text=Problem+Statement+Image" 
+                     alt="Descriptive text about the problem statement" 
+                     class="problem-statement-main-image">
+            </div>
+            <h1 class="problem-statement-heading">Accessibility is a big deal</h1>
+        </div>
+    </section>
+</body>
+</html>

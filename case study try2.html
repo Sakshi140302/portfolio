@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth - Fitness App Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        /* Custom styles for active tab */
+        .tab-button.active {
+            background-color: #4f46e5; /* Indigo 600 */
+            color: white;
+            border-bottom: 2px solid #4f46e5;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-700">GROWTH</a>
+            <div class="space-x-6">
+                <a href="#hero" class="text-gray-600 hover:text-indigo-700 font-medium">Home</a>
+                <a href="#about" class="text-gray-600 hover:text-indigo-700 font-medium">About</a>
+                <a href="#design-process" class="text-gray-600 hover:text-indigo-700 font-medium">Process</a>
+                <a href="#user-insights" class="text-gray-600 hover:text-indigo-700 font-medium">Users</a>
+                <a href="#competitive-analysis" class="text-gray-600 hover:text-indigo-700 font-medium">Analysis</a>
+                <a href="#ia-user-flow" class="text-gray-600 hover:text-indigo-700 font-medium">IA & Flow</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+
+        <section id="hero" class="flex flex-col md:flex-row items-center justify-between py-16 md:py-24 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-xl shadow-lg mb-12">
+            <div class="md:w-1/2 text-center md:text-left p-6">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">Growth - Fitness App: Train with Purpose</h1>
+                <p class="text-lg md:text-xl mb-6 opacity-90">Monitor your sports achievements and training statistics with our intuitive iOS app, designed for your fitness journey.</p>
+                <a href="#about" class="inline-block bg-white text-indigo-700 hover:bg-gray-100 font-semibold py-3 px-8 rounded-full shadow-md transition duration-300 ease-in-out">Explore the App</a>
+                <p class="mt-8 text-sm opacity-80">UI/UX Design by Karina Kryzhanivska</p>
+            </div>
+            <div class="md:w-1/2 p-6 flex justify-center">
+                <img src="https://placehold.co/400x600/5a67d8/ffffff?text=App+Dashboard" alt="App Dashboard Screenshot" class="rounded-xl shadow-2xl max-w-full h-auto">
+            </div>
+        </section>
+
+        <section id="about" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">About the Project</h2>
+            <div class="max-w-3xl mx-auto text-lg text-gray-700 leading-relaxed">
+                <p class="mb-4">The primary goal of this project was to develop an iOS sports application that empowers users to achieve their fitness goals, diligently track their progress, and comprehensively analyze their training data.</p>
+                <p class="mb-4">A significant part of the initiative involved in-depth research into factors influencing self-motivation in fitness. We gathered crucial insights into user perspectives on existing market applications, allowing us to identify pain points and opportunities for innovation.</p>
+                <p class="mb-4">The app's core functionality includes:</p>
+                <ul class="list-disc list-inside ml-4 space-y-2">
+                    <li>Personalized training with a coach.</li>
+                    <li>Comprehensive workout tracking.</li>
+                    <li>Detailed monitoring of sports achievements and training statistics.</li>
+                    <li>Nutrition planning and calorie/water tracking.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="design-process" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Our Design Process</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">The design process involved competitor and user analysis, prototyping, testing, and UI design to create a user-friendly and intuitive application.</p>
+
+            <div class="flex flex-wrap justify-center border-b border-gray-200 mb-8">
+                <button class="tab-button active py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="discovery">Discovery Session</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="idea-validation">Idea Validation</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="ux-research">UX Research</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="prototyping">Prototyping</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="testing">Testing</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="ui-design">UI Design</button>
+            </div>
+
+            <div id="discovery" class="tab-content active p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Discovery Session</h3>
+                <p class="text-gray-600">This initial phase involved understanding the core problem, defining project objectives, and outlining the scope. We collaborated closely to establish a clear vision for the fitness app.</p>
+                <img src="https://placehold.co/600x300/a78bfa/ffffff?text=Discovery+Image" alt="Discovery Session Visual" class="mt-6 rounded-lg shadow-md max-w-full h-auto">
+            </div>
+            <div id="idea-validation" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Idea Validation</h3>
+                <p class="text-gray-600">We validated initial concepts through market research and preliminary user surveys to ensure our proposed solutions aligned with user needs and market demand. This helped refine our core features.</p>
+                <img src="https://placehold.co/600x300/a78bfa/ffffff?text=Idea+Validation+Image" alt="Idea Validation Visual" class="mt-6 rounded-lg shadow-md max-w-full h-auto">
+            </div>
+            <div id="ux-research" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">UX Research</h3>
+                <p class="text-gray-600 mb-4">In-depth UX research was conducted to understand user behaviors, motivations, and pain points. This involved studying factors influencing self-motivation and gathering insights on user views of existing market apps.</p>
+                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-1">
+                    <li>User interviews and surveys</li>
+                    <li>Competitor analysis (detailed in a separate section)</li>
+                    <li>Persona creation</li>
+                    <li>Journey mapping</li>
+                </ul>
+                <img src="https://placehold.co/600x300/a78bfa/ffffff?text=UX+Research+Image" alt="UX Research Visual" class="mt-6 rounded-lg shadow-md max-w-full h-auto">
+            </div>
+            <div id="prototyping" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Prototyping</h3>
+                <p class="text-gray-600 mb-4">Low-fidelity wireframes and high-fidelity interactive prototypes were created to visualize the app's structure and user flows. This allowed for early feedback and iterative improvements.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+                    <img src="https://placehold.co/250x450/c4b5fd/ffffff?text=Wireframe+1" alt="Wireframe 1" class="rounded-lg shadow-md w-full h-auto">
+                    <img src="https://placehold.co/250x450/c4b5fd/ffffff?text=Wireframe+2" alt="Wireframe 2" class="rounded-lg shadow-md w-full h-auto">
+                    <img src="https://placehold.co/250x450/c4b5fd/ffffff?text=Prototype+Screen" alt="Prototype Screen" class="rounded-lg shadow-md w-full h-auto">
+                </div>
+            </div>
+            <div id="testing" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Testing</h3>
+                <p class="text-gray-600">Usability testing was conducted with target users to identify any friction points, gather feedback on the app's intuitiveness, and ensure a smooth user experience. Iterations were made based on test results.</p>
+                <img src="https://placehold.co/600x300/a78bfa/ffffff?text=Testing+Image" alt="Testing Visual" class="mt-6 rounded-lg shadow-md max-w-full h-auto">
+            </div>
+            <div id="ui-design" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">UI Design</h3>
+                <p class="text-gray-600 mb-4">The final visual design was crafted, focusing on a clean, motivating, and user-friendly interface. This included defining color palettes, typography, iconography, and overall aesthetic.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                    <img src="https://placehold.co/300x200/818cf8/ffffff?text=Color+Palette" alt="Color Palette" class="rounded-lg shadow-md w-full h-auto">
+                    <img src="https://placehold.co/300x200/818cf8/ffffff?text=Typography+Examples" alt="Typography Examples" class="rounded-lg shadow-md w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <section id="user-insights" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">User-Centered Design Insights</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">A deep dive into understanding our users, their motivations, challenges, and expectations.</p>
+
+            <div class="flex flex-wrap justify-center border-b border-gray-200 mb-8">
+                <button class="tab-button active py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="job-stories">Job Stories</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="cjm">Customer Journey Map</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="pains">Pains</button>
+                <button class="tab-button py-3 px-6 text-gray-600 hover:text-indigo-700 font-semibold rounded-t-lg transition duration-200 ease-in-out" data-tab="kano-model">Kano Model</button>
+            </div>
+
+            <div id="job-stories" class="tab-content active p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Job Stories</h3>
+                <p class="text-gray-600 mb-4">Job stories help determine what the user wants to achieve and the context of their situation. Understanding these needs helps to create a product that better meets their expectations, increasing user satisfaction.</p>
+                <ul class="list-disc list-inside ml-4 text-gray-600 space-y-2">
+                    <li>When I start a workout, I need clear exercise explanations for correct technique and execution.</li>
+                    <li>When I finish a workout, I want to see the result and the time of the workout to evaluate how well I did.</li>
+                    <li>When I download the app, I want to learn about proper nutrition and exercises to lose weight/keep fit.</li>
+                    <li>When I use a pedometer, I want to track steps and distance to gauge my daily goal achievement.</li>
+                </ul>
+            </div>
+            <div id="cjm" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Customer Journey Map (CJM)</h3>
+                <p class="text-gray-600 mb-4">The CJM helps identify and address weaknesses, problems, and challenges faced by customers. It pinpoints inefficient processes and opportunities to improve customer interactions throughout their journey.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Emergence of a Need</h4>
+                        <p class="text-sm">Actions: Makes decisions to improve their health, well-being, and appearance; Quitting bad habits and changing lifestyle; Decision to change life.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Searching for a Solution</h4>
+                        <p class="text-sm">Actions: Gathering information about the solution to the problem; Identify solutions through advertising, social media, blogs, etc.; Analyze reviews and ratings, research opportunities, compare applications.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Selecting and Downloading</h4>
+                        <p class="text-sm">Actions: Select an application to solve the problem; Download the application you like the most to your phone.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Familiarization with Functionality</h4>
+                        <p class="text-sm">Actions: Overview and first use of the app features; Introduction to exercise and nutrition.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Training and Nutrition Selection</h4>
+                        <p class="text-sm">Actions: Researching available trainings; Choosing a workout you like and starting a class; Search for menus and recipes; Selecting a recipe and cooking.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Stage: Repeated Use of the Application</h4>
+                        <p class="text-sm">Actions: Regular use of the app to track certain indicators, workouts, and healthy eating habits; Leaves a review/rating about the application.</p>
+                        <p class="text-sm mt-1">Goals: To find and compare useful applications, share ideas, and improve the application.</p>
+                    </div>
+                </div>
+            </div>
+            <div id="pains" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Pains</h3>
+                <p class="text-gray-600 mb-4">Identifying user pain points was crucial for designing a solution that truly addresses their needs and frustrations.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-gray-700">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Initial Challenges</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Social pressure due to certain beauty standards.</li>
+                            <li>Feeling tired, uncomfortable while driving, restrictions in clothing due to excess weight.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">App-Related Issues</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Limited choice due to the cost of paid applications.</li>
+                            <li>Unconvincing advertising.</li>
+                            <li>Incompatibility of the application with the device OS.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Usage & Content Issues</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Additional installation of applications.</li>
+                            <li>Expensive paid subscription.</li>
+                            <li>Lots of annoying advertising.</li>
+                            <li>Not clear how to do the exercise.</li>
+                            <li>No nutrition for my health condition.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Post-Usage & Support</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>After leaving the application, need to log in to your account again.</li>
+                            <li>No way to report problems that appear when using the application.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div id="kano-model" class="tab-content p-6 bg-gray-50 rounded-lg">
+                <h3 class="text-2xl font-semibold text-gray-700 mb-4">Kano Model</h3>
+                <p class="text-gray-600 mb-4">The Kano model is used to analyze and understand the requirements and user satisfaction of a product. It helps to identify which aspects are mandatory, nice-to-have, or may lead to dissatisfaction.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Attractive / Delighters 🤩</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Motivational messages</li>
+                            <li>Food and water notifications</li>
+                            <li>Personal chat with a trainer</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">One-dimensional / Performance 👍</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Tips for avoiding physical injuries</li>
+                            <li>Listening to your favorite music</li>
+                            <li>Communicate with other users in the app</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Neutral / Indifferent 😐</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Consideration of the condition (e.g., health status)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <h4 class="font-semibold text-lg mb-2">Basic / Must-be ✅</h4>
+                        <ul class="list-disc list-inside ml-4 text-sm space-y-1">
+                            <li>Training functionality</li>
+                            <li>Basic tracking (steps, distance, time)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="competitive-analysis" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Competitive Analysis</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">The purpose of this analysis was to collect valuable information to understand the strengths and weaknesses of competitors, and to gather ideas for product improvements.</p>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-lg shadow-md">
+                    <thead>
+                        <tr class="bg-indigo-100 text-indigo-800 uppercase text-sm leading-normal">
+                            <th class="py-3 px-6 text-left rounded-tl-lg">Feature</th>
+                            <th class="py-3 px-6 text-left">Apple Fitness</th>
+                            <th class="py-3 px-6 text-left">BetterMe</th>
+                            <th class="py-3 px-6 text-left">Samsung Health</th>
+                            <th class="py-3 px-6 text-left">Nike Training</th>
+                            <th class="py-3 px-6 text-left rounded-tr-lg">Google Fit</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700 text-sm font-light">
+                        <tr class="border-b border-gray-200 hover:bg-gray-100">
+                            <td class="py-3 px-6 text-left whitespace-nowrap">Setting daily goals</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-100">
+                            <td class="py-3 px-6 text-left whitespace-nowrap">Daily activity chart</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-100">
+                            <td class="py-3 px-6 text-left whitespace-nowrap">Built-in music player</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left"></td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-100">
+                            <td class="py-3 px-6 text-left whitespace-nowrap">Nutrition plan</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left"></td>
+                        </tr>
+                        <tr class="hover:bg-gray-100">
+                            <td class="py-3 px-6 text-left whitespace-nowrap rounded-bl-lg">Calorie & water tracker</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                            <td class="py-3 px-6 text-left"></td>
+                            <td class="py-3 px-6 text-left">✔</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="ia-user-flow" class="bg-white p-8 rounded-xl shadow-lg mb-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Information Architecture & User Flow</h2>
+            <div class="max-w-3xl mx-auto text-lg text-gray-700 leading-relaxed">
+                <p class="mb-4"><strong>Information Architecture (IA):</strong> This phase was crucial for creating logical and understandable information structures within the app. It simplifies user navigation, provides quick access to necessary data, and facilitates efficient information retrieval.</p>
+                <p class="mb-6">Key IA elements include:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-xl mb-2">Login / Sign Up</h3>
+                        <ul class="list-disc list-inside ml-4 text-sm">
+                            <li>Email/Password login</li>
+                            <li>Google, Facebook, Apple sign-up options</li>
+                            <li>Email, Name, Gender, Age for sign-up</li>
+                            <li>Survey for personal plan after sign-up</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-xl mb-2">Home Dashboard</h3>
+                        <ul class="list-disc list-inside ml-4 text-sm">
+                            <li>Greetings & Daily Advice/Motivation</li>
+                            <li>Completed/Recommended Workouts</li>
+                            <li>Daily Review (Steps, Calories/Meals, Water)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-xl mb-2">Training Module</h3>
+                        <ul class="list-disc list-inside ml-4 text-sm">
+                            <li>Training by tracker (running, cycling, walking)</li>
+                            <li>Indicators: steps, distance, calories, timer</li>
+                            <li>Multiple types of training</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-xl mb-2">Food & Nutrition</h3>
+                        <ul class="list-disc list-inside ml-4 text-sm">
+                            <li>Adding meals & daily CPFC statistics</li>
+                            <li>Favorite dishes management</li>
+                            <li>Ability to change meal plan</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-sm">
+                        <h3 class="font-semibold text-xl mb-2">Statistics & Charts</h3>
+                        <ul class="list-disc list-inside ml-4 text-sm">
+                            <li>Graphs of calories burned</li>
+                            <li>Heart rate tracking</li>
+                            <li>Workout time analysis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="mt-8 mb-4"><strong>User Flow:</strong> This describes the path a user takes when interacting with the application, including all possible actions and system responses. It was vital for understanding how users would achieve specific goals within the product.</p>
+                <p class="mb-6">Below is a simplified representation of a key user flow:</p>
+                <img src="https://placehold.co/800x400/d1d5db/4b5563?text=User+Flow+Diagram" alt="User Flow Diagram Placeholder" class="rounded-lg shadow-md max-w-full h-auto">
+                <p class="text-sm text-gray-500 mt-2 text-center">*(Detailed user flow diagrams would be embedded here)*</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 mt-12 rounded-t-xl">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-2">Growth - Fitness App</p>
+            <p class="text-sm text-gray-400">&copy; 2023 Karina Kryzhanivska. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-4">
+                <a href="https://www.behance.net/gallery/177567315/Growth-Fitness-App" target="_blank" rel="noopener noreferrer" class="hover:text-indigo-400 transition duration-200">View on Behance</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Get all tab buttons and tab content containers
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            // Function to show a specific tab
+            const showTab = (tabId) => {
+                // Deactivate all tab buttons and hide all tab contents
+                tabButtons.forEach(button => button.classList.remove('active'));
+                tabContents.forEach(content => content.classList.remove('active'));
+
+                // Activate the clicked tab button
+                document.querySelector(`[data-tab="${tabId}"]`).classList.add('active');
+                // Show the corresponding tab content
+                document.getElementById(tabId).classList.add('active');
+            };
+
+            // Add click event listeners to all tab buttons
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const tabId = button.dataset.tab; // Get the data-tab attribute value
+                    showTab(tabId);
+                });
+            });
+
+            // Initialize the first tab as active on page load
+            if (tabButtons.length > 0) {
+                showTab(tabButtons[0].dataset.tab);
+            }
+        });
+    </script>
+</body>
+</html>
